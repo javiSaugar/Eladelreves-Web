@@ -1,0 +1,16 @@
+# Visual Studio / .NET
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.userprefs
+*.rsuser
+
+# Configuracion local con secretos
+appsettings.*.local.json
+secrets.json
+
+# Sistema
+Thumbs.db
+.DS_Store
