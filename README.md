@@ -40,6 +40,23 @@ Portada (logo + clasificaciones + cuadro)
 
 ---
 
+## 🛠️ Tecnología y cómo ejecutarlo
+
+- **ASP.NET Core Razor Pages** sobre **.NET 10**.
+- Proyecto: `Web-Ela-del-revrd/Web-Ela-del-revrd.slnx`.
+
+Con Visual Studio: abre el `.slnx` y pulsa ▶️.
+
+Desde terminal:
+
+```
+dotnet run --project Web-Ela-del-revrd/Web-Ela-del-revrd
+```
+
+> Las carpetas `bin/`, `obj/` y `.vs/` están en el `.gitignore`: no las subas.
+
+---
+
 ## 📱 App móvil (para jueces) — proyecto aparte
 
 App pensada para los **jueces / organización**, con dos secciones:
